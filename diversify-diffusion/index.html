@@ -60,10 +60,28 @@
       text-decoration: underline;
     }
 
+    .authors sup {
+      color: #8ab4ff;
+      font-size: 0.75em;
+      margin-left: 0.1em;
+    }
+
     .affiliations {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.2rem 1.2rem;
+      padding: 0;
       font-size: 0.85rem;
       color: #8f97a8;
       margin: 0 0 2rem;
+    }
+
+    .affiliations sup {
+      color: #8ab4ff;
+      font-size: 0.75em;
+      margin-right: 0.15em;
     }
 
     p {
@@ -102,13 +120,16 @@
     <div class="badge">Coming Soon</div>
     <h1>Diversify Diffusion with Temperature Sampling and Variance-Corrective Time Shifting</h1>
     <ul class="authors">
-      <li><a href="https://peizhuoli.github.io/" target="_blank">Peizhuo Li</a></li>
-      <li>Emre Aksan</li>
-      <li>Alexandru-Eugen Ichim</li>
-      <li>Thabo Beeler</li>
-      <li>Olga Sorkine-Hornung</li>
+      <li><a href="https://peizhuoli.github.io/" target="_blank">Peizhuo Li</a><sup>1</sup></li>
+      <li><a href="https://emreaksan.github.io/" target="_blank">Emre Aksan</a><sup>2</sup></li>
+      <li><a href="https://alexandruichim.com/" target="_blank">Alexandru-Eugen Ichim</a><sup>2</sup></li>
+      <li><a href="https://thabobeeler.com/" target="_blank">Thabo Beeler</a><sup>2</sup></li>
+      <li><a href="https://igl.ethz.ch/people/sorkine/" target="_blank">Olga Sorkine-Hornung</a><sup>1</sup></li>
     </ul>
-    <p class="affiliations">ETH Zurich &nbsp;&middot;&nbsp; Google</p>
+    <ul class="affiliations">
+      <li><sup>1</sup>ETH Zurich</li>
+      <li><sup>2</sup>Google</li>
+    </ul>
     <p>This project page is under construction. Check back soon for details.</p>
     <a class="back" href="https://peizhuoli.github.io/">&larr; Back to homepage</a>
   </div>
