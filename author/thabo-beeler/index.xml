@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Thabo Beeler | Peizhuo Li</title>
+    <link>https://peizhuoli.github.io/author/thabo-beeler/</link>
+      <atom:link href="https://peizhuoli.github.io/author/thabo-beeler/index.xml" rel="self" type="application/rss+xml" />
+    <description>Thabo Beeler</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 13 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://peizhuoli.github.io/images/icon_hu_25f6b4012a65115b.png</url>
+      <title>Thabo Beeler</title>
+      <link>https://peizhuoli.github.io/author/thabo-beeler/</link>
+    </image>
+    
+    <item>
+      <title>Diversify Diffusion with Temperature Sampling and Variance-Corrective Time Shifting</title>
+      <link>https://peizhuoli.github.io/publication/diversify-diffusion/</link>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://peizhuoli.github.io/publication/diversify-diffusion/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
